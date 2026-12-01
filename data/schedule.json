@@ -65697,6 +65697,43 @@
     "detailText": "2026.11.28\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年11月27日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
   },
   {
+    "id": "schedule-4588",
+    "scheduleId": "4588",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-11-30",
+    "title": "NTV『DayDay.』9:00-11:10",
+    "url": "https://ini-official.com/schedule/detail/4588",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.ntv.co.jp/dayday/",
+        "url": "https://www.ntv.co.jp/dayday/"
+      }
+    ],
+    "detailText": "2026.11.30\n[Mon]\nTV\nNTV『DayDay.』9:00-11:10\n▼番組名\nNTV『DayDay.』\n▼放送日時\n2026年11月30日（月）9:00-11:10\n▼番組HP\nhttps://www.ntv.co.jp/dayday/\nシュウ・フェンファンが出演いたします。"
+  },
+  {
+    "id": "schedule-4608",
+    "scheduleId": "4608",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-01",
+    "title": "CHEER Vol.76",
+    "url": "https://ini-official.com/schedule/detail/4608",
+    "members": [
+      "木村柾哉"
+    ],
+    "externalLinks": [],
+    "detailText": "2026.12.01\n[Tue]\nMagazine\nCHEER Vol.76\n木村柾哉 インタビュー"
+  },
+  {
     "id": "schedule-4602",
     "scheduleId": "4602",
     "type": "schedule",
@@ -65751,6 +65788,25 @@
     "detailText": "2026.12.05\n[Sat]\nTV\nCX『めちゃイケ誕生30周年記念番組 めちゃ×2メチャってるッ！』18:30-23:10\n▼番組名\nCX『めちゃイケ誕生30周年記念番組 めちゃ×2メチャってるッ！』\n▼放送日時\n2026年12月5日（土）18:30-23:10\n▼番組HP\nhttps://www.fujitv.co.jp/mecha3/"
   },
   {
+    "id": "schedule-4584",
+    "scheduleId": "4584",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-05",
+    "title": "TOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00",
+    "url": "https://ini-official.com/schedule/detail/4584",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://audee.jp/program/show/59121",
+        "url": "https://audee.jp/program/show/59121"
+      }
+    ],
+    "detailText": "2026.12.05\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月4日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
+  },
+  {
     "id": "schedule-4582",
     "scheduleId": "4582",
     "type": "schedule",
@@ -65765,6 +65821,27 @@
     ],
     "externalLinks": [],
     "detailText": "2026.12.07\n[Mon]\nLive／Event\n映画『高校生家族』公開記念プレミアイベント\n◾️日程\n2026年12月7日（月）夕刻\n◾️会場\n東京都内・某所\n木村柾哉が登壇いたします。"
+  },
+  {
+    "id": "schedule-4609",
+    "scheduleId": "4609",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-07",
+    "title": "Re:ZON VOL.4",
+    "url": "https://ini-official.com/schedule/detail/4609",
+    "members": [
+      "木村柾哉"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.fbooks.jp/rezon/",
+        "url": "https://www.fbooks.jp/rezon/"
+      }
+    ],
+    "detailText": "2026.12.07\n[Mon]\nMagazine\nRe:ZON VOL.4\nhttps://www.fbooks.jp/rezon/\n木村柾哉 インタビュー"
   },
   {
     "id": "schedule-4542",
@@ -65803,6 +65880,25 @@
       }
     ],
     "detailText": "2026.12.12\n[Sat]\nLive／Event\n2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\n◾️日程\n12月12日(土) 開場15:00（予定）/ 開演17:00（予定）★\n12月13日(日) 開場15:00（予定）/ 開演17:00（予定）\n★INIは12/12(土)に出演いたします。\n◾️会場\nMUFGスタジアム（国立競技場）\n◾️番組HP\nhttps://music-bank.jp/"
+  },
+  {
+    "id": "schedule-4585",
+    "scheduleId": "4585",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-12",
+    "title": "TOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00",
+    "url": "https://ini-official.com/schedule/detail/4585",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://audee.jp/program/show/59121",
+        "url": "https://audee.jp/program/show/59121"
+      }
+    ],
+    "detailText": "2026.12.12\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月11日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
   },
   {
     "id": "schedule-4605",
@@ -65855,6 +65951,46 @@
     "detailText": "2026.12.16\n[Wed]\nRelease\n『LEGEND』\n西洸人feat.参加曲「Let you go feat. HIROTO (INI)」が収録された\nちゃんみなさんの最新アルバム『LEGEND』が本日11月11日（水）より音源配信スタートいたしました。\nなお、CDアルバムの発売は12月16日（水）を予定しています。ぜひお聴きください。\n▼作品情報\nちゃんみな NEW ALBUM 『LEGEND』\nhttps://chanmina.lnk.to/LEGEND_ST_PKG\n©NO LABEL MUSIC / Sony Music Labels Inc.\n[配信アルバム]\n2026年11月11日（水）配信スタート\nhttps://NOLABEL.lnk.to/LEGEND_paps\n[CD]\n2026年12月16日（水）発売\nhttps://chanmina.lnk.to/LEGEND_PKG"
   },
   {
+    "id": "schedule-4586",
+    "scheduleId": "4586",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-19",
+    "title": "TOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00",
+    "url": "https://ini-official.com/schedule/detail/4586",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://audee.jp/program/show/59121",
+        "url": "https://audee.jp/program/show/59121"
+      }
+    ],
+    "detailText": "2026.12.19\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月18日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
+  },
+  {
+    "id": "schedule-4610",
+    "scheduleId": "4610",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-22",
+    "title": "美的 2027年2月号",
+    "url": "https://ini-official.com/schedule/detail/4610",
+    "members": [
+      "木村柾哉"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.biteki.com",
+        "url": "https://www.biteki.com"
+      }
+    ],
+    "detailText": "2026.12.22\n[Tue]\nMagazine\n美的 2027年2月号\nhttps://www.biteki.com\n木村柾哉 インタビュー"
+  },
+  {
     "id": "schedule-4574",
     "scheduleId": "4574",
     "type": "schedule",
@@ -65892,6 +66028,25 @@
     "detailText": "2026.12.23\n[Wed]\nMagazine\nモデルプレスカウントダウンマガジン vol.14\n木村柾哉 インタビュー"
   },
   {
+    "id": "schedule-4607",
+    "scheduleId": "4607",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-25",
+    "title": "EX『ミュージックステーション SUPER LIVE 2026』16:30-23:10",
+    "url": "https://ini-official.com/schedule/detail/4607",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://www.tv-asahi.co.jp/music/",
+        "url": "https://www.tv-asahi.co.jp/music/"
+      }
+    ],
+    "detailText": "2026.12.25\n[Fri]\nTV\nEX『ミュージックステーション SUPER LIVE 2026』16:30-23:10\n▼番組名\nEX『ミュージックステーション SUPER LIVE 2026』\n▼放送日時\n2026年12月25日（金）16:30-23:10\n▼番組HP\nhttps://www.tv-asahi.co.jp/music/"
+  },
+  {
     "id": "schedule-4604",
     "scheduleId": "4604",
     "type": "schedule",
@@ -65911,6 +66066,25 @@
       }
     ],
     "detailText": "2026.12.25\n[Fri]\nMagazine\nBARFOUT! SPECIAL EDITION MIDWINTER 2026\nhttps://barfout.jp/culture/5783/\n木村柾哉 インタビュー"
+  },
+  {
+    "id": "schedule-4587",
+    "scheduleId": "4587",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-26",
+    "title": "TOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00",
+    "url": "https://ini-official.com/schedule/detail/4587",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://audee.jp/program/show/59121",
+        "url": "https://audee.jp/program/show/59121"
+      }
+    ],
+    "detailText": "2026.12.26\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月25日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
   },
   {
     "id": "schedule-4299",
