@@ -65750,6 +65750,20 @@
     "detailText": "2026.12.01\n[Tue]\nMagazine\nJ Movie Magazine Vol.137\n木村柾哉 インタビュー"
   },
   {
+    "id": "schedule-4617",
+    "scheduleId": "4617",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "release",
+    "categoryLabel": "Release",
+    "date": "2026-12-02",
+    "title": "Lemino・WOWOW『ストーブリーグ』Blu-ray BOX",
+    "url": "https://ini-official.com/schedule/detail/4617",
+    "members": [],
+    "externalLinks": [],
+    "detailText": "2026.12.02\n[Wed]\nRelease\nLemino・WOWOW『ストーブリーグ』Blu-ray BOX\n◼️発売日\n2026年12月2日（水）\n価格：20,900円（税込）\n特典：【映像特典】予告編集 【封入特典】ブックレット（16P）※予定\n※商品の仕様は変更となる場合がございます。\n早期購入特典：オリジナルチケットホルダー\n※無くなり次第終了となります。\n発売元：カルチュア・パブリッシャーズ\n販売元：ハピネット・メディアマーケティング\n＜レンタル＞\n『ストーブリーグ』DVDレンタル開始（全4巻）\n2026年12月2日(水)～\n発売元・レンタル販売元：カルチュア・パブリッシャーズ"
+  },
+  {
     "id": "schedule-4600",
     "scheduleId": "4600",
     "type": "schedule",
@@ -65970,6 +65984,48 @@
     "detailText": "2026.12.19\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月18日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
   },
   {
+    "id": "schedule-4612",
+    "scheduleId": "4612",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-21",
+    "title": "TOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00",
+    "url": "https://ini-official.com/schedule/detail/4612",
+    "members": [
+      "髙塚大夢"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.tfm.co.jp/lock/",
+        "url": "https://www.tfm.co.jp/lock/"
+      }
+    ],
+    "detailText": "2026.12.21\n[Mon]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月21日（月）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
+  },
+  {
+    "id": "schedule-4613",
+    "scheduleId": "4613",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-22",
+    "title": "TOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00",
+    "url": "https://ini-official.com/schedule/detail/4613",
+    "members": [
+      "髙塚大夢"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.tfm.co.jp/lock/",
+        "url": "https://www.tfm.co.jp/lock/"
+      }
+    ],
+    "detailText": "2026.12.22\n[Tue]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月22日（火）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
+  },
+  {
     "id": "schedule-4610",
     "scheduleId": "4610",
     "type": "schedule",
@@ -65989,6 +66045,27 @@
       }
     ],
     "detailText": "2026.12.22\n[Tue]\nMagazine\n美的 2027年2月号\nhttps://www.biteki.com\n木村柾哉 インタビュー"
+  },
+  {
+    "id": "schedule-4614",
+    "scheduleId": "4614",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-23",
+    "title": "TOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00",
+    "url": "https://ini-official.com/schedule/detail/4614",
+    "members": [
+      "髙塚大夢"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.tfm.co.jp/lock/",
+        "url": "https://www.tfm.co.jp/lock/"
+      }
+    ],
+    "detailText": "2026.12.23\n[Wed]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月23日（水）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
   },
   {
     "id": "schedule-4574",
@@ -66026,6 +66103,27 @@
     ],
     "externalLinks": [],
     "detailText": "2026.12.23\n[Wed]\nMagazine\nモデルプレスカウントダウンマガジン vol.14\n木村柾哉 インタビュー"
+  },
+  {
+    "id": "schedule-4615",
+    "scheduleId": "4615",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-24",
+    "title": "TOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00",
+    "url": "https://ini-official.com/schedule/detail/4615",
+    "members": [
+      "髙塚大夢"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.tfm.co.jp/lock/",
+        "url": "https://www.tfm.co.jp/lock/"
+      }
+    ],
+    "detailText": "2026.12.24\n[Thu]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月24日（木）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
   },
   {
     "id": "schedule-4607",
