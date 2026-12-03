@@ -65764,6 +65764,25 @@
     "detailText": "2026.12.02\n[Wed]\nRelease\nLemino・WOWOW『ストーブリーグ』Blu-ray BOX\n◼️発売日\n2026年12月2日（水）\n価格：20,900円（税込）\n特典：【映像特典】予告編集 【封入特典】ブックレット（16P）※予定\n※商品の仕様は変更となる場合がございます。\n早期購入特典：オリジナルチケットホルダー\n※無くなり次第終了となります。\n発売元：カルチュア・パブリッシャーズ\n販売元：ハピネット・メディアマーケティング\n＜レンタル＞\n『ストーブリーグ』DVDレンタル開始（全4巻）\n2026年12月2日(水)～\n発売元・レンタル販売元：カルチュア・パブリッシャーズ"
   },
   {
+    "id": "schedule-4637",
+    "scheduleId": "4637",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "release",
+    "categoryLabel": "Release",
+    "date": "2026-12-04",
+    "title": "DIGITAL RELEASE『Present (A.G.O Remix)』",
+    "url": "https://ini-official.com/schedule/detail/4637",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "http://lnk.to/INI_Present_A.G.O_Remix",
+        "url": "http://lnk.to/INI_Present_A.G.O_Remix"
+      }
+    ],
+    "detailText": "2026.12.04\n[Fri]\nRelease\nDIGITAL RELEASE『Present (A.G.O Remix)』\n■楽曲名\nPresent (A.G.O Remix)\n■配信リンク\nhttp://lnk.to/INI_Present_A.G.O_Remix\n■配信開始日\n2026年12月4日（金）0:00～"
+  },
+  {
     "id": "schedule-4600",
     "scheduleId": "4600",
     "type": "schedule",
@@ -66299,5 +66318,181 @@
       }
     ],
     "detailText": "2027.02.10\n[Wed]\nLive／Event\nThank YOU From INI ～5th Anniversary Fan Meeting～\n◾️日程\n2027年2月10日（水）\n18:00開場 19:00開演\n※公演内容、公演日程、出演者等は急遽変更になる場合がございます。あらかじめご了承ください。\n◾️会場\n有明アリーナ\n◾️番組HP\nhttps://www.tfm.co.jp/5th_fromini/"
+  },
+  {
+    "id": "schedule-4633",
+    "scheduleId": "4633",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-04-04",
+    "title": "髙塚 大夢's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4633",
+    "members": [
+      "髙塚大夢"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.04.04\n[Sun]\nBirthday\n髙塚 大夢's Birthday！"
+  },
+  {
+    "id": "schedule-4632",
+    "scheduleId": "4632",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-06-01",
+    "title": "西 洸人's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4632",
+    "members": [
+      "西洸人"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.06.01\n[Tue]\nBirthday\n西 洸人's Birthday！"
+  },
+  {
+    "id": "schedule-4631",
+    "scheduleId": "4631",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-06-03",
+    "title": "後藤 威尊's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4631",
+    "members": [
+      "後藤威尊"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.06.03\n[Thu]\nBirthday\n後藤 威尊's Birthday！"
+  },
+  {
+    "id": "schedule-4630",
+    "scheduleId": "4630",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-06-12",
+    "title": "シュウ・フェンファン's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4630",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.06.12\n[Sat]\nBirthday\nシュウ・フェンファン's Birthday！"
+  },
+  {
+    "id": "schedule-4626",
+    "scheduleId": "4626",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-06-14",
+    "title": "尾崎 匠海's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4626",
+    "members": [
+      "尾崎匠海"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.06.14\n[Mon]\nBirthday\n尾崎 匠海's Birthday！"
+  },
+  {
+    "id": "schedule-4629",
+    "scheduleId": "4629",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-08-10",
+    "title": "藤牧 京介's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4629",
+    "members": [
+      "藤牧京介"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.08.10\n[Tue]\nBirthday\n藤牧 京介's Birthday！"
+  },
+  {
+    "id": "schedule-4625",
+    "scheduleId": "4625",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-08-30",
+    "title": "池﨑 理人's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4625",
+    "members": [
+      "池﨑理人"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.08.30\n[Mon]\nBirthday\n池﨑 理人's Birthday！"
+  },
+  {
+    "id": "schedule-4627",
+    "scheduleId": "4627",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-10-10",
+    "title": "佐野 雄大 's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4627",
+    "members": [
+      "佐野雄大"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.10.10\n[Sun]\nBirthday\n佐野 雄大 's Birthday！"
+  },
+  {
+    "id": "schedule-4628",
+    "scheduleId": "4628",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-10-10",
+    "title": "木村 柾哉's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4628",
+    "members": [
+      "木村柾哉"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.10.10\n[Sun]\nBirthday\n木村 柾哉's Birthday！"
+  },
+  {
+    "id": "schedule-4624",
+    "scheduleId": "4624",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-10-13",
+    "title": "田島 将吾's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4624",
+    "members": [
+      "田島将吾"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.10.13\n[Wed]\nBirthday\n田島 将吾's Birthday！"
+  },
+  {
+    "id": "schedule-4623",
+    "scheduleId": "4623",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "birthday",
+    "categoryLabel": "Birthday",
+    "date": "2027-10-30",
+    "title": "松田 迅's Birthday！",
+    "url": "https://ini-official.com/schedule/detail/4623",
+    "members": [
+      "松田迅"
+    ],
+    "externalLinks": [],
+    "detailText": "2027.10.30\n[Sat]\nBirthday\n松田 迅's Birthday！"
   }
 ]
