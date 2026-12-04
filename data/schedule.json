@@ -65856,6 +65856,27 @@
     "detailText": "2026.12.07\n[Mon]\nLive／Event\n映画『高校生家族』公開記念プレミアイベント\n◾️日程\n2026年12月7日（月）夕刻\n◾️会場\n東京都内・某所\n木村柾哉が登壇いたします。"
   },
   {
+    "id": "schedule-4638",
+    "scheduleId": "4638",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-07",
+    "title": "InRed 2027年1月・2月合併号",
+    "url": "https://ini-official.com/schedule/detail/4638",
+    "members": [
+      "木村柾哉"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://inredweb.jp/",
+        "url": "https://inredweb.jp/"
+      }
+    ],
+    "detailText": "2026.12.07\n[Mon]\nMagazine\nInRed 2027年1月・2月合併号\nhttps://inredweb.jp/\n木村柾哉 インタビュー"
+  },
+  {
     "id": "schedule-4609",
     "scheduleId": "4609",
     "type": "schedule",
@@ -66064,6 +66085,25 @@
       }
     ],
     "detailText": "2026.12.22\n[Tue]\nMagazine\n美的 2027年2月号\nhttps://www.biteki.com\n木村柾哉 インタビュー"
+  },
+  {
+    "id": "schedule-4639",
+    "scheduleId": "4639",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-23",
+    "title": "EX「15th Anniversary テレビ朝日ドリームフェスティバル2026」12/22（火）深夜24:45-25:45",
+    "url": "https://ini-official.com/schedule/detail/4639",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://dreamfestival.jp/",
+        "url": "https://dreamfestival.jp/"
+      }
+    ],
+    "detailText": "2026.12.23\n[Wed]\nTV\nEX「15th Anniversary テレビ朝日ドリームフェスティバル2026」12/22（火）深夜24:45-25:45\n▼番組名\nEX「15th Anniversary テレビ朝日ドリームフェスティバル2026」\n▼放送日時\n2026年12月22日（火）24:45-25:45\n▼番組HP\nhttps://dreamfestival.jp/"
   },
   {
     "id": "schedule-4614",
