@@ -65907,14 +65907,77 @@
     "date": "2026-12-09",
     "title": "CX『2026 FNS 歌謡祭 第2夜』18:30-21:54",
     "url": "https://ini-official.com/schedule/detail/4542",
-    "members": [],
+    "members": [
+      "木村柾哉"
+    ],
     "externalLinks": [
       {
         "label": "https://www.fujitv.co.jp/FNS/",
         "url": "https://www.fujitv.co.jp/FNS/"
       }
     ],
-    "detailText": "2026.12.09\n[Wed]\nTV\nCX『2026 FNS 歌謡祭 第2夜』18:30-21:54\n▼番組名\nCX『2026 FNS 歌謡祭 第2夜』\n▼放送日時\n2026年12月9日（水）18:30-21:54\n▼番組HP\nhttps://www.fujitv.co.jp/FNS/"
+    "detailText": "2026.12.09\n[Wed]\nTV\nCX『2026 FNS 歌謡祭 第2夜』18:30-21:54\n▼番組名\nCX『2026 FNS 歌謡祭 第2夜』\n▼放送日時\n2026年12月9日（水）18:30-21:54\n▼番組HP\nhttps://www.fujitv.co.jp/FNS/\nINIが出演いたします。\nまた、木村柾哉は映画『高校生家族』スペシャルライブにて、オリジナル楽曲「KIZUNA」を披露いたします。"
+  },
+  {
+    "id": "schedule-4645",
+    "scheduleId": "4645",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-10",
+    "title": "NTV『DayDay.』9:00-11:10",
+    "url": "https://ini-official.com/schedule/detail/4645",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.ntv.co.jp/dayday/",
+        "url": "https://www.ntv.co.jp/dayday/"
+      }
+    ],
+    "detailText": "2026.12.10\n[Thu]\nTV\nNTV『DayDay.』9:00-11:10\n▼番組名\nNTV『DayDay.』\n▼放送日時\n2026年12月10日（木）9:00-11:10\n▼番組HP\nhttps://www.ntv.co.jp/dayday/\nシュウ・フェンファンが出演いたします。"
+  },
+  {
+    "id": "schedule-4606",
+    "scheduleId": "4606",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "web_media",
+    "categoryLabel": "Web Media",
+    "date": "2026-12-10",
+    "title": "Lemino『INI 1×1 DINER #5』19:00～",
+    "url": "https://ini-official.com/schedule/detail/4606",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://lemino.docomo.ne.jp/ft/0000026/",
+        "url": "https://lemino.docomo.ne.jp/ft/0000026/"
+      }
+    ],
+    "detailText": "2026.12.10\n[Thu]\nWeb Media\nLemino『INI 1×1 DINER #5』19:00～\n▼番組名\nLemino『INI 1×1 DINER\n#5\n』\n▼放送日時\n2026年12月10日（木）19:00〜\n▼番組HP\nhttps://lemino.docomo.ne.jp/ft/0000026/"
+  },
+  {
+    "id": "schedule-4644",
+    "scheduleId": "4644",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-11",
+    "title": "J-WAVE『START LINE』16:30-20:00",
+    "url": "https://ini-official.com/schedule/detail/4644",
+    "members": [
+      "西洸人"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.j-wave.co.jp/original/startline/",
+        "url": "https://www.j-wave.co.jp/original/startline/"
+      }
+    ],
+    "detailText": "2026.12.11\n[Fri]\nRadio\nJ-WAVE『START LINE』16:30-20:00\n▼番組名\nJ-WAVE『START LINE』\n▼放送日時\n2026年12月11日（金）16:30-20:00\n▼番組HP\nhttps://www.j-wave.co.jp/original/startline/\n西洸人が生出演いたします。\n※17:00頃の出演を予定しております。"
   },
   {
     "id": "schedule-4510",
@@ -65934,6 +65997,27 @@
       }
     ],
     "detailText": "2026.12.12\n[Sat]\nLive／Event\n2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN\n◾️日程\n12月12日(土) 開場15:00（予定）/ 開演17:00（予定）★\n12月13日(日) 開場15:00（予定）/ 開演17:00（予定）\n★INIは12/12(土)に出演いたします。\n◾️会場\nMUFGスタジアム（国立競技場）\n◾️番組HP\nhttps://music-bank.jp/"
+  },
+  {
+    "id": "schedule-4641",
+    "scheduleId": "4641",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-12",
+    "title": "NHK『沼にハマってきいてみた』20:00-20:30",
+    "url": "https://ini-official.com/schedule/detail/4641",
+    "members": [
+      "髙塚大夢"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.nhk.jp/p/hamatta/ts/KNY2YKWLG9/",
+        "url": "https://www.nhk.jp/p/hamatta/ts/KNY2YKWLG9/"
+      }
+    ],
+    "detailText": "2026.12.12\n[Sat]\nTV\nNHK『沼にハマってきいてみた』20:00-20:30\n▼番組名\nNHK『沼にハマってきいてみた』\n▼放送日時\n2026年12月12日（土）20:00-20:30\n▼番組HP\nhttps://www.nhk.jp/p/hamatta/ts/KNY2YKWLG9/\n髙塚大夢が出演いたします。"
   },
   {
     "id": "schedule-4585",
@@ -66125,6 +66209,27 @@
       }
     ],
     "detailText": "2026.12.23\n[Wed]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月23日（水）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
+  },
+  {
+    "id": "schedule-4646",
+    "scheduleId": "4646",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-23",
+    "title": "SATUR Solid Drawstring Bag Book",
+    "url": "https://ini-official.com/schedule/detail/4646",
+    "members": [
+      "後藤威尊"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://satur-jp.com/",
+        "url": "https://satur-jp.com/"
+      }
+    ],
+    "detailText": "2026.12.23\n[Wed]\nMagazine\nSATUR Solid Drawstring Bag Book\nhttps://satur-jp.com/\n後藤威尊 表紙"
   },
   {
     "id": "schedule-4574",
