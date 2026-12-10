@@ -66060,6 +66060,27 @@
     "detailText": "2026.12.15\n[Tue]\nMagazine\nキネマ旬報 NEXT Vol.74\nhttps://www.kinejunshop.com\n木村柾哉 インタビュー"
   },
   {
+    "id": "schedule-4652",
+    "scheduleId": "4652",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-15",
+    "title": "月刊わんこ vol.37",
+    "url": "https://ini-official.com/schedule/detail/4652",
+    "members": [
+      "尾崎匠海"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://gekkanwanko.kawaiishop.jp/",
+        "url": "https://gekkanwanko.kawaiishop.jp/"
+      }
+    ],
+    "detailText": "2026.12.15\n[Tue]\nMagazine\n月刊わんこ vol.37\nhttps://gekkanwanko.kawaiishop.jp/\n尾崎匠海 通常版 表紙＆インタビュー / Special Edition 裏表紙&インタビュー"
+  },
+  {
     "id": "schedule-4566",
     "scheduleId": "4566",
     "type": "schedule",
