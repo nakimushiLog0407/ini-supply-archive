@@ -66129,6 +66129,27 @@
     "detailText": "2026.12.19\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月18日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
   },
   {
+    "id": "schedule-4642",
+    "scheduleId": "4642",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-20",
+    "title": "J-WAVE『TOKYO BEATS FOUNDATION』12/19（土）深夜25:00-27:00",
+    "url": "https://ini-official.com/schedule/detail/4642",
+    "members": [
+      "西洸人"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.j-wave.co.jp/original/tokyobeats/",
+        "url": "https://www.j-wave.co.jp/original/tokyobeats/"
+      }
+    ],
+    "detailText": "2026.12.20\n[Sun]\nRadio\nJ-WAVE『TOKYO BEATS FOUNDATION』12/19（土）深夜25:00-27:00\n▼番組名\nJ-WAVE『TOKYO BEATS FOUNDATION』\n▼放送日時\n2026年12月19日（土）25:00-27:00\n▼番組HP\nhttps://www.j-wave.co.jp/original/tokyobeats/\n西洸人が出演いたします。"
+  },
+  {
     "id": "schedule-4612",
     "scheduleId": "4612",
     "type": "schedule",
@@ -66368,6 +66389,48 @@
       }
     ],
     "detailText": "2026.12.26\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月25日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
+  },
+  {
+    "id": "schedule-4649",
+    "scheduleId": "4649",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-31",
+    "title": "CX『新しいカギ 2026年大晦日SP』18:00-22:00",
+    "url": "https://ini-official.com/schedule/detail/4649",
+    "members": [
+      "尾崎匠海"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.fujitv.co.jp/newkey/",
+        "url": "https://www.fujitv.co.jp/newkey/"
+      }
+    ],
+    "detailText": "2026.12.31\n[Thu]\nTV\nCX『新しいカギ 2026年大晦日SP』18:00-22:00\n▼番組名\nCX『新しいカギ 2026年大晦日SP』\n▼放送日時\n2026年12月31日（木）18:00-22:00\n▼番組HP\nhttps://www.fujitv.co.jp/newkey/\n尾崎匠海が出演いたします。"
+  },
+  {
+    "id": "schedule-4619",
+    "scheduleId": "4619",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2027-01-04",
+    "title": "KTV『アンメット ある脳外科医の日記 #1』22:00-23:15",
+    "url": "https://ini-official.com/schedule/detail/4619",
+    "members": [
+      "尾崎匠海"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.ktv.jp/unmet2027/",
+        "url": "https://www.ktv.jp/unmet2027/"
+      }
+    ],
+    "detailText": "2027.01.04\n[Mon]\nTV\nKTV『アンメット ある脳外科医の日記 #1』22:00-23:15\n▼番組名\nKTV『アンメット ある脳外科医の日記 #1』\n▼放送日時\n2027年1月4日（月）22:00-23:15\n▼番組HP\nhttps://www.ktv.jp/unmet2027/\n尾崎匠海（風間灯織 役）"
   },
   {
     "id": "schedule-4299",
