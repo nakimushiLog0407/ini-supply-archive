@@ -66150,6 +66150,28 @@
     "detailText": "2026.12.20\n[Sun]\nRadio\nJ-WAVE『TOKYO BEATS FOUNDATION』12/19（土）深夜25:00-27:00\n▼番組名\nJ-WAVE『TOKYO BEATS FOUNDATION』\n▼放送日時\n2026年12月19日（土）25:00-27:00\n▼番組HP\nhttps://www.j-wave.co.jp/original/tokyobeats/\n西洸人が出演いたします。"
   },
   {
+    "id": "schedule-4660",
+    "scheduleId": "4660",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-21",
+    "title": "TBS『CDTVライブ！ライブ！クリスマス年間ランキングFes.』18:00-22:00",
+    "url": "https://ini-official.com/schedule/detail/4660",
+    "members": [
+      "尾崎匠海",
+      "藤牧京介"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.tbs.co.jp/cdtv_livelive/",
+        "url": "https://www.tbs.co.jp/cdtv_livelive/"
+      }
+    ],
+    "detailText": "2026.12.21\n[Mon]\nTV\nTBS『CDTVライブ！ライブ！クリスマス年間ランキングFes.』18:00-22:00\n▼番組名\nTBS『CDTVライブ！ライブ！クリスマス年間ランキングFes.』\n▼放送日時\n2026年12月21日（月）18:00-22:00\n▼番組HP\nhttps://www.tbs.co.jp/cdtv_livelive/\nINIは「You Know What To Do」を披露、また尾崎匠海・藤牧京介がカバー企画へ出演を予定しております。"
+  },
+  {
     "id": "schedule-4612",
     "scheduleId": "4612",
     "type": "schedule",
@@ -66568,6 +66590,25 @@
       }
     ],
     "detailText": "2027.02.10\n[Wed]\nLive／Event\nThank YOU From INI ～5th Anniversary Fan Meeting～\n◾️日程\n2027年2月10日（水）\n18:00開場 19:00開演\n※公演内容、公演日程、出演者等は急遽変更になる場合がございます。あらかじめご了承ください。\n◾️会場\n有明アリーナ\n◾️番組HP\nhttps://www.tfm.co.jp/5th_fromini/"
+  },
+  {
+    "id": "schedule-4661",
+    "scheduleId": "4661",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "live_event",
+    "categoryLabel": "Live／Event",
+    "date": "2027-03-28",
+    "title": "CDTVライブ！ライブ！春の大感謝祭2027",
+    "url": "https://ini-official.com/schedule/detail/4661",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://www.tbs.co.jp/cdtv_livelive/articles/20261214.html",
+        "url": "https://www.tbs.co.jp/cdtv_livelive/articles/20261214.html"
+      }
+    ],
+    "detailText": "2027.03.28\n[Sun]\nLive／Event\nCDTVライブ！ライブ！春の大感謝祭2027\n◾️公演名\n「CDTVライブ！ライブ！春の大感謝祭2027」\n◾️日程\n3月27日(土) 開場16:30 / 開演18:00\n3月28日(日) 開場16:30 / 開演18:00\n※INIは3月28日(日)に出演いたします。\n◾️会場\nKアリーナ横浜\n◾️イベント詳細\nhttps://www.tbs.co.jp/cdtv_livelive/articles/20261214.html"
   },
   {
     "id": "schedule-4633",
