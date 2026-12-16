@@ -64861,6 +64861,27 @@
     "detailText": "2026.10.21\n[Wed]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年10月21日（水）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
   },
   {
+    "id": "schedule-4665",
+    "scheduleId": "4665",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-10-21",
+    "title": "Quick Japan vol.186",
+    "url": "https://ini-official.com/schedule/detail/4665",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://qjweb.jp/",
+        "url": "https://qjweb.jp/"
+      }
+    ],
+    "detailText": "2026.10.21\n[Wed]\nMagazine\nQuick Japan vol.186\nhttps://qjweb.jp/\nシュウ・フェンファン エッセイ連載"
+  },
+  {
     "id": "schedule-4518",
     "scheduleId": "4518",
     "type": "schedule",
@@ -66108,6 +66129,48 @@
       }
     ],
     "detailText": "2026.12.16\n[Wed]\nRelease\n『LEGEND』\n西洸人feat.参加曲「Let you go feat. HIROTO (INI)」が収録された\nちゃんみなさんの最新アルバム『LEGEND』が本日11月11日（水）より音源配信スタートいたしました。\nなお、CDアルバムの発売は12月16日（水）を予定しています。ぜひお聴きください。\n▼作品情報\nちゃんみな NEW ALBUM 『LEGEND』\nhttps://chanmina.lnk.to/LEGEND_ST_PKG\n©NO LABEL MUSIC / Sony Music Labels Inc.\n[配信アルバム]\n2026年11月11日（水）配信スタート\nhttps://NOLABEL.lnk.to/LEGEND_paps\n[CD]\n2026年12月16日（水）発売\nhttps://chanmina.lnk.to/LEGEND_PKG"
+  },
+  {
+    "id": "schedule-4667",
+    "scheduleId": "4667",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-17",
+    "title": "NTV『DayDay.』9:00-11:10",
+    "url": "https://ini-official.com/schedule/detail/4667",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.ntv.co.jp/dayday/",
+        "url": "https://www.ntv.co.jp/dayday/"
+      }
+    ],
+    "detailText": "2026.12.17\n[Thu]\nTV\nNTV『DayDay.』9:00-11:10\n▼番組名\nNTV『DayDay.』\n▼放送日時\n2026年12月17日（木）9:00-11:10\n▼番組HP\nhttps://www.ntv.co.jp/dayday/\nシュウ・フェンファンが出演いたします。"
+  },
+  {
+    "id": "schedule-4666",
+    "scheduleId": "4666",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-18",
+    "title": "Quick Japan vol.187",
+    "url": "https://ini-official.com/schedule/detail/4666",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://qjweb.jp/",
+        "url": "https://qjweb.jp/"
+      }
+    ],
+    "detailText": "2026.12.18\n[Fri]\nMagazine\nQuick Japan vol.187\nhttps://qjweb.jp/\nシュウ・フェンファン エッセイ連載"
   },
   {
     "id": "schedule-4586",
