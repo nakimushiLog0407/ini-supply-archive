@@ -66436,6 +66436,25 @@
     "detailText": "2026.12.25\n[Fri]\nTV\nEX『ミュージックステーション SUPER LIVE 2026』16:30-23:10\n▼番組名\nEX『ミュージックステーション SUPER LIVE 2026』\n▼放送日時\n2026年12月25日（金）16:30-23:10\n▼番組HP\nhttps://www.tv-asahi.co.jp/music/"
   },
   {
+    "id": "schedule-4668",
+    "scheduleId": "4668",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-25",
+    "title": "MTV『MTV VMAJ 2026 -Behind The Scenes- Vol.1』16:00-16:30",
+    "url": "https://ini-official.com/schedule/detail/4668",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://www.mtvjapan.com/music/programs/202612-092",
+        "url": "https://www.mtvjapan.com/music/programs/202612-092"
+      }
+    ],
+    "detailText": "2026.12.25\n[Fri]\nTV\nMTV『MTV VMAJ 2026 -Behind The Scenes- Vol.1』16:00-16:30\n▼番組名\nMTV『MTV VMAJ 2026 -Behind The Scenes- Vol.1』\n▼放送日時\n2026年12月25日（金）16:00-16:30\n▼番組HP\nhttps://www.mtvjapan.com/music/programs/202612-092"
+  },
+  {
     "id": "schedule-4604",
     "scheduleId": "4604",
     "type": "schedule",
