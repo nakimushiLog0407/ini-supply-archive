@@ -66359,6 +66359,27 @@
     "detailText": "2026.12.23\n[Wed]\nMagazine\nSATUR Solid Drawstring Bag Book\nhttps://satur-jp.com/\n後藤威尊 表紙"
   },
   {
+    "id": "schedule-4669",
+    "scheduleId": "4669",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-23",
+    "title": "ViVi 2027年2/3月号",
+    "url": "https://ini-official.com/schedule/detail/4669",
+    "members": [
+      "西洸人"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.vivi.tv/magazine/",
+        "url": "https://www.vivi.tv/magazine/"
+      }
+    ],
+    "detailText": "2026.12.23\n[Wed]\nMagazine\nViVi 2027年2/3月号\nhttps://www.vivi.tv/magazine/\n西洸人 表紙&インタビュー"
+  },
+  {
     "id": "schedule-4574",
     "scheduleId": "4574",
     "type": "schedule",
