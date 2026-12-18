@@ -66277,6 +66277,31 @@
     "detailText": "2026.12.22\n[Tue]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月22日（火）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
   },
   {
+    "id": "schedule-4671",
+    "scheduleId": "4671",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-22",
+    "title": "JUNON 2027年2月号",
+    "url": "https://ini-official.com/schedule/detail/4671",
+    "members": [
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://junon-tv.jp",
+        "url": "https://junon-tv.jp/"
+      },
+      {
+        "label": "",
+        "url": "https://www.shufu.co.jp/tax_magazine_kind/junon/"
+      }
+    ],
+    "detailText": "2026.12.22\n[Tue]\nMagazine\nJUNON 2027年2月号\nhttps://junon-tv.jp\nシュウ・フェンファン インタビュー"
+  },
+  {
     "id": "schedule-4610",
     "scheduleId": "4610",
     "type": "schedule",
@@ -66514,6 +66539,25 @@
       }
     ],
     "detailText": "2026.12.26\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月25日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
+  },
+  {
+    "id": "schedule-4659",
+    "scheduleId": "4659",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-28",
+    "title": "NTV『発表︕今年イチバン聴いた歌〜年間ミュージックアワード 2026〜』17:30-22:54",
+    "url": "https://ini-official.com/schedule/detail/4659",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://www.ntv.co.jp/music-award/",
+        "url": "https://www.ntv.co.jp/music-award/"
+      }
+    ],
+    "detailText": "2026.12.28\n[Mon]\nTV\nNTV『発表︕今年イチバン聴いた歌〜年間ミュージックアワード 2026〜』17:30-22:54\n▼番組名\nNTV『発表︕今年イチバン聴いた歌〜年間ミュージックアワード 2026〜』\n▼放送日時\n2026年12月28日（月）17:30-22:54\n▼番組HP\nhttps://www.ntv.co.jp/music-award/"
   },
   {
     "id": "schedule-4649",
