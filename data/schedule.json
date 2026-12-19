@@ -66256,6 +66256,27 @@
     "detailText": "2026.12.21\n[Mon]\nRadio\nTOKYO FM/JFN『SCHOOL OF LOCK!』22:00-23:00\n▼番組名\nTOKYO FM/JFN『SCHOOL OF LOCK!』\n▼放送日時\n2026年12月21日（月）22:00-23:00\n▼番組HP\nhttps://www.tfm.co.jp/lock/\n髙塚大夢が生出演いたします。"
   },
   {
+    "id": "schedule-4670",
+    "scheduleId": "4670",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2026-12-21",
+    "title": "WWD BEAUTY 12月21＆28日合併号",
+    "url": "https://ini-official.com/schedule/detail/4670",
+    "members": [
+      "西洸人"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.wwdjapan.com/brand_tag/wwd-beauty",
+        "url": "https://www.wwdjapan.com/brand_tag/wwd-beauty"
+      }
+    ],
+    "detailText": "2026.12.21\n[Mon]\nMagazine\nWWD BEAUTY 12月21＆28日合併号\nhttps://www.wwdjapan.com/brand_tag/wwd-beauty\n西洸人 表紙&インタビュー"
+  },
+  {
     "id": "schedule-4613",
     "scheduleId": "4613",
     "type": "schedule",
@@ -66539,6 +66560,28 @@
       }
     ],
     "detailText": "2026.12.26\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2026年12月25日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
+  },
+  {
+    "id": "schedule-4677",
+    "scheduleId": "4677",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2026-12-26",
+    "title": "bayfm『KEIYOGINKO GRAND COUNTDOWN REAL』15:00-17:50",
+    "url": "https://ini-official.com/schedule/detail/4677",
+    "members": [
+      "田島将吾",
+      "藤牧京介"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://program.bayfm.co.jp/real/",
+        "url": "https://program.bayfm.co.jp/real/"
+      }
+    ],
+    "detailText": "2026.12.26\n[Sat]\nRadio\nbayfm『KEIYOGINKO GRAND COUNTDOWN REAL』15:00-17:50\n▼番組名\nbayfm『KEIYOGINKO GRAND COUNTDOWN REAL』\n▼放送日時\n2026年12月26日（土）15:00-17:50\n▼番組HP\nhttps://program.bayfm.co.jp/real/\n田島将吾、藤牧京介がコメント出演いたします。"
   },
   {
     "id": "schedule-4659",
