@@ -66643,6 +66643,25 @@
     "detailText": "2026.12.31\n[Thu]\nTV\nCX『新しいカギ 2026年大晦日SP』18:00-22:00\n▼番組名\nCX『新しいカギ 2026年大晦日SP』\n▼放送日時\n2026年12月31日（木）18:00-22:00\n▼番組HP\nhttps://www.fujitv.co.jp/newkey/\n尾崎匠海が出演いたします。"
   },
   {
+    "id": "schedule-4685",
+    "scheduleId": "4685",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "radio",
+    "categoryLabel": "Radio",
+    "date": "2027-01-02",
+    "title": "TOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00",
+    "url": "https://ini-official.com/schedule/detail/4685",
+    "members": [],
+    "externalLinks": [
+      {
+        "label": "https://audee.jp/program/show/59121",
+        "url": "https://audee.jp/program/show/59121"
+      }
+    ],
+    "detailText": "2027.01.02\n[Sat]\nRadio\nTOKYO FM/JFN『From INI』毎週金曜日深夜25:00-27:00\n▼番組名\nTOKYO FM/JFN『From INI』\n▼放送日時\n2027年1月1日（金）25:00-27:00\n▼番組HP\nhttps://audee.jp/program/show/59121"
+  },
+  {
     "id": "schedule-4619",
     "scheduleId": "4619",
     "type": "schedule",
