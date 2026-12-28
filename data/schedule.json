@@ -66584,6 +66584,50 @@
     "detailText": "2026.12.26\n[Sat]\nRadio\nbayfm『KEIYOGINKO GRAND COUNTDOWN REAL』15:00-17:50\n▼番組名\nbayfm『KEIYOGINKO GRAND COUNTDOWN REAL』\n▼放送日時\n2026年12月26日（土）15:00-17:50\n▼番組HP\nhttps://program.bayfm.co.jp/real/\n田島将吾、藤牧京介がコメント出演いたします。"
   },
   {
+    "id": "schedule-4673",
+    "scheduleId": "4673",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-28",
+    "title": "NTV『DayDay.』9:00-10:25",
+    "url": "https://ini-official.com/schedule/detail/4673",
+    "members": [
+      "後藤威尊",
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.ntv.co.jp/dayday/",
+        "url": "https://www.ntv.co.jp/dayday/"
+      }
+    ],
+    "detailText": "2026.12.28\n[Mon]\nTV\nNTV『DayDay.』9:00-10:25\n▼番組名\nNTV『DayDay.』\n▼放送日時\n2026年12月28日（月）9:00-10:25\n▼番組HP\nhttps://www.ntv.co.jp/dayday/\n後藤威尊、シュウ・フェンファンが出演いたします。"
+  },
+  {
+    "id": "schedule-4672",
+    "scheduleId": "4672",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2026-12-28",
+    "title": "NTV『ZIP!』5:50-9:00",
+    "url": "https://ini-official.com/schedule/detail/4672",
+    "members": [
+      "後藤威尊",
+      "シュウ・フェンファン"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.ntv.co.jp/zip/",
+        "url": "https://www.ntv.co.jp/zip/"
+      }
+    ],
+    "detailText": "2026.12.28\n[Mon]\nTV\nNTV『ZIP!』5:50-9:00\n▼番組名\nNTV『ZIP!』\n▼放送日時\n2026年12月28日（月）5:50-9:00\n▼番組HP\nhttps://www.ntv.co.jp/zip/\n後藤威尊、シュウ・フェンファンが出演いたします。"
+  },
+  {
     "id": "schedule-4659",
     "scheduleId": "4659",
     "type": "schedule",
@@ -66641,6 +66685,27 @@
       }
     ],
     "detailText": "2026.12.31\n[Thu]\nTV\nCX『新しいカギ 2026年大晦日SP』18:00-22:00\n▼番組名\nCX『新しいカギ 2026年大晦日SP』\n▼放送日時\n2026年12月31日（木）18:00-22:00\n▼番組HP\nhttps://www.fujitv.co.jp/newkey/\n尾崎匠海が出演いたします。"
+  },
+  {
+    "id": "schedule-4674",
+    "scheduleId": "4674",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "tv",
+    "categoryLabel": "TV",
+    "date": "2027-01-01",
+    "title": "CX『クイズ＄ミリオネア』17:00-21:30",
+    "url": "https://ini-official.com/schedule/detail/4674",
+    "members": [
+      "尾崎匠海"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.fujitv.co.jp/quiz_millionaire/",
+        "url": "https://www.fujitv.co.jp/quiz_millionaire/"
+      }
+    ],
+    "detailText": "2027.01.01\n[Fri]\nTV\nCX『クイズ＄ミリオネア』17:00-21:30\n▼番組名\nCX『クイズ＄ミリオネア』\n▼放送日時\n2027年1月1日（金）17:00-21:30\n▼番組HP\nhttps://www.fujitv.co.jp/quiz_millionaire/\n尾崎匠海が出演いたします。"
   },
   {
     "id": "schedule-4685",
@@ -66845,6 +66910,27 @@
       }
     ],
     "detailText": "2027.01.24\n[Sun]\nLive／Event\nLAPOSTA 2027＠TOKYO DOME\n〈タイトル〉\nLAPOSTA 2027\n〈公演日程〉\n[東京・東京ドーム]\n2027/1/23（土）開場16:00 / 開演18:00\n2027/1/24（日）開場15:00 / 開演17:00\n[大阪・京セラドーム大阪]\n2027/2/6（土）開場16:00 / 開演18:00\n2027/2/7（日）開場14:00 / 開演16:00\n〈特設ページ〉\nhttps://lapone.jp/feature/laposta2027"
+  },
+  {
+    "id": "schedule-4592",
+    "scheduleId": "4592",
+    "type": "schedule",
+    "group": "schedule",
+    "category": "magazine",
+    "categoryLabel": "Magazine",
+    "date": "2027-02-01",
+    "title": "PERCE NEIGE vol.05",
+    "url": "https://ini-official.com/schedule/detail/4592",
+    "members": [
+      "尾崎匠海"
+    ],
+    "externalLinks": [
+      {
+        "label": "https://www.mediapal.co.jp/",
+        "url": "https://www.mediapal.co.jp/"
+      }
+    ],
+    "detailText": "2027.02.01\n[Mon]\nMagazine\nPERCE NEIGE vol.05\nhttps://www.mediapal.co.jp/\n尾崎匠海 巻頭グラビア&インタビュー"
   },
   {
     "id": "schedule-4530",
