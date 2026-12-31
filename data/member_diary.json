@@ -5821,5 +5821,23 @@
     "title": "あっという間の年末",
     "member": "シュウ・フェンファン",
     "url": "https://ini-official.com/blog/detail/701/"
+  },
+  {
+    "id": "member-diary-699",
+    "type": "member_diary",
+    "group": "fc",
+    "date": "2026-12-31",
+    "title": "SHOGO blog",
+    "member": "田島 将吾",
+    "url": "https://ini-official.com/blog/detail/699/"
+  },
+  {
+    "id": "member-diary-702",
+    "type": "member_diary",
+    "group": "fc",
+    "date": "2026-12-31",
+    "title": "2026",
+    "member": "藤牧 京介",
+    "url": "https://ini-official.com/blog/detail/702/"
   }
 ]
