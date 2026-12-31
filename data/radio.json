@@ -988,5 +988,23 @@
     "title": "INI WEB RADIO vol.94",
     "thumbnail": "https://ini-official.com/static2/prod/new_movie/thumbnail/337/d4536384a61ab94a61bbdce880c08a348e35854f31312a2332ee1fb05077091f_t.png",
     "url": "https://ini-official.com/streams/detail/647"
+  },
+  {
+    "id": "radio-650",
+    "type": "radio",
+    "group": "fc",
+    "date": "2026-12-30",
+    "title": "「きょうすけ らじお。」#15",
+    "thumbnail": "https://ini-official.com/static2/prod/new_movie/thumbnail/337/5dc0540aef23a4492d87a4b95248204a0f16a4a4c83c1157df5831677f8bf0f3_t.png",
+    "url": "https://ini-official.com/streams/detail/650"
+  },
+  {
+    "id": "radio-651",
+    "type": "radio",
+    "group": "fc",
+    "date": "2026-12-31",
+    "title": "「きょうすけ らじお。」#16",
+    "thumbnail": "https://ini-official.com/static2/prod/new_movie/thumbnail/337/6eae968b590b34fb77182787bce900e38b465902aee564880ebdcb6986023378_t.png",
+    "url": "https://ini-official.com/streams/detail/651"
   }
 ]
